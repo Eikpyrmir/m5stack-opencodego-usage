@@ -1,0 +1,6 @@
+{
+  "ssid": "YOUR_SSID",
+  "password": "YOUR_PASSWORD",
+  "api_key": "YOUR_OPENCODE_API_KEY",
+  "interval_s": 300
+}
